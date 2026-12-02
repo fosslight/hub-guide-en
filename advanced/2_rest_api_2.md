@@ -237,6 +237,33 @@ This is a feature provided to make authentication easier when using Swagger UI. 
             </td>
         </tr>
         <tr style="background-color: white;">
+            <td><span class="highlight">POST /api/v2/projects/{id}</span></td>
+            <td style="text-align: center;"><span class="highlight">JSON</span></td>
+            <td>
+                Update basic information for a Project.<br><br>
+                <ul class="description-list">
+                    <li><strong class="highlight-black"><span style="color: red;">(required)</span> id</strong>: Target project ID</li>
+                    <li><strong class="highlight-black">additionalInformation</strong>: Additional information about the project</li>
+                    <li><strong class="highlight-black">distributionSite</strong>: Select the distribution site (input as /api/v2/codes value)</li>
+                    <li><strong class="highlight-black">distributionType</strong>: Select the distribution type (input as /api/v2/codes value)</li>
+                    <li><strong class="highlight-black">networkServerType</strong>: Select whether it is a network server (Y: YES, N: NO)</li>
+                    <li><strong class="highlight-black">noticeType</strong>: Select the type of notice (input as /api/v2/codes value)</li>
+                    <li><strong class="highlight-black">noticeTypeEtc</strong>: If it is Platform-generate, select the type (input as /api/v2/codes value)</li>
+                    <li><strong class="highlight-black">osType</strong>: Select the OS type (input as /api/v2/codes value)</li>
+                    <li><strong class="highlight-black">osTypeEtc</strong>: Additional OS type information</li>
+                    <li><strong class="highlight-black">priority</strong>: Select priority based on the urgency of the project (input as /api/v2/codes value)</li>
+                    <li><strong class="highlight-black">prjName</strong>: Project name</li>
+                    <li><strong class="highlight-black">prjVersion</strong>: Project version</li>
+                    <li><strong class="highlight-black">userComment</strong>: User comment</li>
+                </ul>
+                <p><strong>※ Note</strong></p>
+                <ul class="description-list">
+                    <li><strong class="highlight-black">Items handled by separate APIs</strong>: Model Information(updateModelList API), Edit Permission(addPrjEditor API), Security Person / Security Mail(Security-related APIs)</li>
+                    <li><strong class="highlight-black">Response note</strong>: If there is no target to change or no status change (no-change), history/comment/mail content is not changed</li>
+                </ul>
+            </td>
+        </tr>
+        <tr style="background-color: white;">
             <td><span class="highlight">GET /api/v2/projects/models</span></td>
             <td style="text-align: center;"><span class="highlight">JSON</span></td>
             <td>
