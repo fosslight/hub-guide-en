@@ -14,6 +14,6 @@ Projects with the Distribution Type set to Security are intended to manage secur
 
 For general projects, Identification can be confirmed only after all components in the SBOM have been reviewed and license information has been registered. For Security projects, Identification can be confirmed regardless of whether component reviews have been completed, enabling faster security monitoring.
 
-This allows users to receive notification emails when new security vulnerabilities are discovered.
+This allows users to receive notification emails when new security vulnerabilities are discovered for registered components.
 
 ※ For projects that require open source information or license review, change the Distribution Type from Security to an appropriate type and submit the request.
