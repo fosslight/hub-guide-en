@@ -23,7 +23,7 @@ Click the + button at the top-left of the OSS Table to fill OSS information.
 <img src="images/1_upload_report1.png" alt="select" class="styled-image">
 2. Select 'Upload Analysis Result', then click the Upload button to upload the FOSSLight Report file.  
 Supported formats are Excel, SPDX, and CycloneDX.  
-The report file must be 50 MB or smaller, and the total number of rows loaded, including rows already loaded, must not exceed 30,000.
+(Enterprise only) The report file must be 50 MB or smaller, and the total number of rows loaded, including rows already loaded, must not exceed 30,000.
 <img src="images/1_upload_report2.png" alt="select" class="styled-image">
 3. Left: sheet list. Right: select the tab to upload to.  
 One sheet per tab; sheets starting with the tab name are selected by default. Uncheck sheets you don't want to load.
